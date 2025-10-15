@@ -1,7 +1,7 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Ivana Veličković| 12.10.2025.|
-|  0.2 |                       |         |            |
+|  0.2 | Dodani sastanci u prikazu aktivnosti grupe| Ivana Veličković|15.10.2025.|
 |      |                       |         |            |
 
 
