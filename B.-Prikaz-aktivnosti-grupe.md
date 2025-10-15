@@ -4,22 +4,32 @@ TO DO
 _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
+Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.  
 >> * LOŠE dogovor načina komunikacije 
 >> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
 > * opis druge teme
 > * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+1. sastanak
+* Datum: 10. listopada 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+  * odabran voditelj tima: Ivana Veličković
+  * osmišljeno ime tima: semikolonizatori
+  * uspostavljena Whatsapp grupa svih članova  
+  
+2. sastanak
+* Datum: 15. listopada 2025.
+* Prisustvovali: Ivana Veličković, Petar Blatančić-Vuković, Mia Grahovac,Ivan Miloš, Marin Denić
+* Teme sastanka:
+  * komentirana je podjela uloga i odabir programskih jezika
+  * uspostavljena je Jira vizualna ploča
+  * dogovorena je raspodjela poslova vezano uz dokumentaciju  
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
