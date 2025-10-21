@@ -25,7 +25,7 @@ Ive Šarić
   
 2. sastanak
 * Datum: 15. listopada 2025.
-* Prisustvovali: Ivana Veličković, Petar Blatančić-Vuković, Mia Grahovac,Ivan Miloš, Marin Denić
+* Prisustvovali: Ivana Veličković, Petar Blatančić-Vuković, Mia Grahovac, Ivan Miloš, Marin Denić
 * Teme sastanka:
   * komentirana je podjela uloga i odabir programskih jezika
   * uspostavljena je Jira vizualna ploča
