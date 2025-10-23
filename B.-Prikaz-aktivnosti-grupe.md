@@ -55,7 +55,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Opis pojedinih obrazaca |        |        |        |        |        |        |        |
 | Dijagram obrazaca |        |        |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |        |        |        |        |
-| Opis ostalih zahtjeva |        |        |        |        |        |        |        |
+| Opis ostalih zahtjeva |        |        |        |     2   |        |        |        |
 | Arhitektura i dizajn sustava |        |        |        |        |        |        |        |
 | Baza podataka |        |        |        |        |        |        |        |
 | Dijagram razreda |        |        |        |        |        |        |        |
