@@ -1,4 +1,4 @@
-TO DO 
+# ## TO DO 
 
 #Dnevnik sastajanja
 _**Kontinuirano osvježavanje**_
@@ -51,7 +51,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |----------------|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
 | Upravljanje projektom |        |        |        |        |        |        |        |
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
-| Funkcionalni zahtjevi |        |        |        |        |        |        |        |
+| Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |        |        |        |        |        |
 | Dijagram obrazaca |        |        |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |        |        |        |        |
