@@ -31,6 +31,21 @@ Ive Šarić
   * uspostavljena je Jira vizualna ploča
   * dogovorena je raspodjela poslova vezano uz dokumentaciju  
 
+3. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * prokomentirani trenutno odrađeni Use Case dijagrami
+  * dogovoreno da će Klara napraviti Use Case obrasce, a Mia dizajn u Figmi
+  * dogovoren plan rada za sljedeći tjedan: osmišljavanje baze podataka i arhitekture sustava
+  * umjesto Jire, odlučeno je korištenje Notion vizualne ploče zbog tehničkih poteškoća koje je Jira zadavala
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -53,7 +68,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |        |        |        |        |        |
-| Dijagram obrazaca |        |        |        |        |        |        |        |
+| Dijagram obrazaca |    5    |        |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |        |        |        |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
 | Arhitektura i dizajn sustava |        |        |        |        |        |        |        |
