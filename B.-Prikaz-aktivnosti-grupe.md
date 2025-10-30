@@ -67,7 +67,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Upravljanje projektom |        |        |        |        |        |        |        |
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
-| Opis pojedinih obrazaca |        |        |        |        |        |        |        |
+| Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
 | Dijagram obrazaca |    5    |        |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |        |        |        |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
