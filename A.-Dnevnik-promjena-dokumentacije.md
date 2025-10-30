@@ -6,7 +6,7 @@
 |  0.4 | Napravljen opis projektnog zadatka | Ivana Veličković| 21.10.2025.|
 |  0.5 | Napisani ostali zahtjevi | Klara Bilać | 22.10.2025.|
 |  0.6 | Dodani dionici i aktori | Ivana Veličković | 23.10.2025.|
-
+|  0.7 | Dodani obrasci | Klara Bilać | 30.10.2025.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
