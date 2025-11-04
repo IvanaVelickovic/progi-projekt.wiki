@@ -8,6 +8,7 @@
 |  0.6 | Dodani dionici i aktori | Ivana Veličković | 23.10.2025.|
 |  0.7 | Dodani obrasci | Klara Bilać | 30.10.2025.|
 |  0.8 | Dodani dijagrami obrazaca uporabe (pod 1, 2 i 3) | Ivana Veličković | 30.10.2025.|
+|  0.9 | Dodani dijagrami obrazaca uporabe (pod 4 i 5) | Petar Blatančić-Vuković | 31.10.2025.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
