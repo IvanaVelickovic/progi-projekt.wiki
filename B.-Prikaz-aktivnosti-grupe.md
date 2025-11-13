@@ -46,6 +46,20 @@ Ive Šarić
   * dogovoren plan rada za sljedeći tjedan: osmišljavanje baze podataka i arhitekture sustava
   * umjesto Jire, odlučeno je korištenje Notion vizualne ploče zbog tehničkih poteškoća koje je Jira zadavala
 
+4. sastanak
+* Datum: 6. studenog 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * dogovor oko funkcionalnosti vezanih za registraciju i prijavu
+  * dogovoreno korištenje github brancheva
+  * određeni detalji vezani uz dizajn
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -64,7 +78,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Aktivnost (u satima) / Član | Ivana Veličković | Petar Blatančić-Vuković | Klara Bilać | Mia Grahovac | Ivan Miloš | Marin Denić | Ive Šarić |
 |----------------|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| Upravljanje projektom |        |        |        |        |        |        |        |
+| Upravljanje projektom |    10    |        |        |        |        |        |        |
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
@@ -81,7 +95,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Ispitivanje programskog rješenja |        |        |        |        |        |        |        |
 | Dijagram razmještaja |        |        |        |        |        |        |        |
 | Upute za puštanje u pogon |        |        |        |        |        |        |        |
-| Dnevnik sastajanja |        |        |        |        |        |        |        |
+| Dnevnik sastajanja |    1    |        |        |        |        |        |        |
 | Zaključak i budući rad |        |        |        |        |        |        |        |
 | Popis literature |        |        |        |        |        |        |        |
 | Dodatne stavke kako ste podijelili |        |        |        |        |        |        |        |
