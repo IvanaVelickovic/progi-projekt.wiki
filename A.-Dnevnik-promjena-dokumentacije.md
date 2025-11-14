@@ -9,7 +9,14 @@
 |  0.7 | Dodani obrasci | Klara Bilać | 30.10.2025.|
 |  0.8 | Dodani dijagrami obrazaca uporabe (pod 1, 2 i 3) | Ivana Veličković | 30.10.2025.|
 |  0.9 | Dodani dijagrami obrazaca uporabe (pod 4 i 5) | Petar Blatančić-Vuković | 31.10.2025.|
-|  1.0| Ispravljene pravopisne greške u dokumentaciji.| Klara Bilać | 14.11.2025.|
+|  1.0 | Dodani opisi obrazaca uporabe | Klara Bilać | 31.10.2025.|
+|  1.1 | Dodani sekvencijski dijagrami | Marin Denić | 3.11.2025.|
+|  1.2 | Dodana dokumentacija za arhitekturu sustava | Marin Denić | 3.11.2025.|
+|  1.3 | Dodani UML dijagram stanja i UML dijagrami aktivnosti  | Ivan Miloš | 5.11.2025.|
+|  1.4 | Dodan opis tablica za bazu podataka | Ive Šarić | 8.11.2025.|
+|  1.5 | Dodan dijagram baze podataka | Ive Šarić | 11.11.2025.|
+|  1.6 | Ispravljene pravopisne greške u dokumentaciji| Klara Bilać | 14.11.2025.|
+|  1.7 | Dodana literatura i nadopunjen dnevnik promjene dokumentacije | Mia Grahovac | 14.11.2025.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
