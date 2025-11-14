@@ -16,7 +16,8 @@
 |  1.4 | Dodan opis tablica za bazu podataka | Ive Šarić | 8.11.2025.|
 |  1.5 | Dodan dijagram baze podataka | Ive Šarić | 11.11.2025.|
 |  1.6 | Ispravljene pravopisne greške u dokumentaciji| Klara Bilać | 14.11.2025.|
-|  1.7 | Dodana literatura i nadopunjen dnevnik promjene dokumentacije | Mia Grahovac | 14.11.2025.|
+|  1.7 | Dodani opisi sekvencijskih dijagrama | Mia Grahovac | 14.11.2025.|
+|  1.8 | Dodana literatura i nadopunjen dnevnik promjene dokumentacije | Mia Grahovac | 14.11.2025.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
