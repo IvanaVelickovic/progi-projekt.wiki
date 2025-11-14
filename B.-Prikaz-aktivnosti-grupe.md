@@ -61,7 +61,7 @@ Ive Šarić
   * određeni detalji vezani uz dizajn
 
 5. sastanak
-* Datum: 11. studenog 2025.
+* Datum: 14. studenog 2025.
 * Prisustvovali: Ivana Veličković, 
 Petar Blatančić-Vuković, 
 Klara Bilać, 
