@@ -60,6 +60,19 @@ Ive Šarić
   * dogovoreno korištenje github brancheva
   * određeni detalji vezani uz dizajn
 
+5. sastanak
+* Datum: 11. studenog 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * dogovor oko funkcionalnosti vezanih za uređivanje profila učenika
+  * analiza i komentiranje rješenja login-a i registracije
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
