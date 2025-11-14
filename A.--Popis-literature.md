@@ -22,4 +22,3 @@ books/SE
 17. System Design for Beginners Course, https://www.youtube.com/watch?v=m8Icp_Cid5o
 18. The ULTIMATE Guide to Spring Boot: Spring Boot for Beginners, https://www.youtube.com/watch?v=Nv2DERaMx-4
 19. PostgreSQL - Naming Conventions, https://www.geeksforgeeks.org/postgresql/postgresql-naming-conventions/
-20. PostgreSQL documentation, https://www.postgresql.org/docs/
