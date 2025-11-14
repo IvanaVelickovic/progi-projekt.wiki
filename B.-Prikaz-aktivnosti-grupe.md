@@ -86,7 +86,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Sekvencijski dijagrami |        |        |        |        |        |        |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
 | Arhitektura i dizajn sustava |        |        |        |        |        |        |        |
-| Baza podataka |        |        |        |        |        |        |        |
+| Baza podataka |        |        |        |        |        |        |       30 |
 | Dijagram razreda |        |        |        |        |        |        |        |
 | Dijagram stanja |        |        |        |        |        |        |        |
 | Dijagram aktivnosti |        |        |        |        |        |        |        |
