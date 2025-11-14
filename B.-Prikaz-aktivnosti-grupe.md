@@ -96,7 +96,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
 | Dijagram obrazaca |    5    |    3    |        |        |        |        |        |
-| Sekvencijski dijagrami |        |        |        |        |        |        |        |
+| Sekvencijski dijagrami |        |        |        |   2   |        |        |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
 | Arhitektura i dizajn sustava |        |        |        |        |        |        |        |
 | Baza podataka |        |        |        |        |        |        |       30 |
@@ -112,7 +112,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Zaključak i budući rad |        |        |        |        |        |        |        |
 | Popis literature |        |        |        |        |        |        |        |
 | Dodatne stavke kako ste podijelili |        |        |        |        |        |        |        |
-| Izrada dizajna |        |        |   2    |   18   |        |        |        |
+| Izrada dizajna |        |        |   2    |   20   |        |        |        |
 | Izrada aplikacije |        |        |        |        |        |        |        |
 | Izrada početne stranice |        |        |        |        |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |        |        |
