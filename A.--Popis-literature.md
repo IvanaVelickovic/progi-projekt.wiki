@@ -16,3 +16,4 @@ books/SE
 11. React, https://react.dev/
 12. Spring Boot, https://spring.io/projects/spring-boot
 13. PostgreSQL, https://www.postgresql.org/
+14. OAuth API, https://oauth.net/2/
