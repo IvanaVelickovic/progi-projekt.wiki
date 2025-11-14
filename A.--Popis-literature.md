@@ -9,3 +9,10 @@ Engineering, Rutgers University, http://www.ece.rutgers.edu/˜marsic/
 books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
+7. React Tutorial for Beginners, https://www.youtube.com/watch?v=SqcY0GlETPk
+8. Figma Tutorial for Beginners(13-min crash course!), https://youtu.be/jQ1sfKIl50E?si=4OjYcNidGwFkjBbz
+9. The ULTIMATE Guide to Spring Boot: Spring Boot for Beginners, https://youtu.be/Nv2DERaMx-4?si=jk4-BqC1z-2p8hdO 
+10. Baze podataka, FER ZPR, https://www.fer.unizg.hr/predmet/bazpod
+11. React, https://react.dev/
+12. Spring Boot, https://spring.io/projects/spring-boot
+13. PostgreSQL, https://www.postgresql.org/
