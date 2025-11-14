@@ -17,3 +17,7 @@ books/SE
 12. Spring Boot, https://spring.io/projects/spring-boot
 13. PostgreSQL, https://www.postgresql.org/
 14. OAuth API, https://oauth.net/2/
+15. Design A Website In Under 1 Hour With Figma, https://www.youtube.com/watch?v=FK4YusHIIj0&t=2731s
+16. Spring Boot Tutorial for Beginners [2025], https://www.youtube.com/watch?v=gJrjgg1KVL4
+17. System Design for Beginners Course, https://www.youtube.com/watch?v=m8Icp_Cid5o
+18. The ULTIMATE Guide to Spring Boot: Spring Boot for Beginners, https://www.youtube.com/watch?v=Nv2DERaMx-4
