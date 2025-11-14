@@ -99,6 +99,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Zaključak i budući rad |        |        |        |        |        |        |        |
 | Popis literature |        |        |        |        |        |        |        |
 | Dodatne stavke kako ste podijelili |        |        |        |        |        |        |        |
+| Izrada dizajna |        |        |        |   18   |        |        |        |
 | Izrada aplikacije |        |        |        |        |        |        |        |
 | Izrada početne stranice |        |        |        |        |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |        |        |
