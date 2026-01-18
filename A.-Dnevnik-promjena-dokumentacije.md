@@ -18,6 +18,7 @@
 |  1.6 | Ispravljene pravopisne greške u dokumentaciji| Klara Bilać | 14.11.2025.|
 |  1.7 | Dodani opisi sekvencijskih dijagrama | Mia Grahovac | 14.11.2025.|
 |  1.8 | Dodana literatura i nadopunjen dnevnik promjene dokumentacije | Mia Grahovac | 14.11.2025.|
+|  1.9 | Dodan ispitni slučaj za Login.tsx u poglavlje 6 | Ivana Veličković | 18.1.2026.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
