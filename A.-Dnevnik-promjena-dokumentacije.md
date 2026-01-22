@@ -21,6 +21,7 @@
 |  1.9 | Dodan ispitni slučaj za Login.tsx u poglavlje 6 | Ivana Veličković | 18.1.2026.|
 |  2.0 | Popunjeno poglavlje 7. Tehnologije za implementaciju aplikacije | Ivana Veličković | 20.1.2026.|
 |  2.1 | Dodano još ispitnih slučajeva za frontend u poglavlje 6 | Ivana Veličković | 22.1.2026.|
+|  2.2 | Dodani opisi dijagrama komponenata i razmještaja | Mia Grahovac | 22.1.2026.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
