@@ -149,14 +149,14 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Korištene tehnologije i alati |    2    |        |        |        |        |        |        |
 | Ispitivanje programskog rješenja |    3    |        |        |        |        |        |        |
 | Dijagram razmještaja |        |        |        |        |        |        |        |
-| Upute za puštanje u pogon |        |        |        |        |        |        |        |
-| Dnevnik sastajanja |    1    |        |        |        |        |        |        |
-| Zaključak i budući rad |        |        |        |        |        |        |        |
+| Upute za puštanje u pogon |        |        |   8     |        |        |        |        |
+| Dnevnik sastajanja |    1    |        |   1     |        |        |        |        |
+| Zaključak i budući rad |        |        |   4     |        |        |        |        |
 | Popis literature |        |        |        |        |        |        |        |
-| Izrada dizajna |    26    |        |   2    |   20   |        |        |        |
+| Izrada dizajna |    26    |        |   15   |   20   |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |        |        |
 | Spajanje s bazom podataka |        |        |        |        |        |        |        |
-| Frontend |   100     |        |        |        |        |        |        |
+| Frontend |   100     |        | 50       |        |        |        |        |
 | Backend |        |        |        |        |        |        |        |
 | Spajanje frontenda i backenda |    28    |        |        |        |        |        |        |
 
