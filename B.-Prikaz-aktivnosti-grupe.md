@@ -136,7 +136,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |----------------|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
 | Upravljanje projektom |    50    |        |        |        |        |        |        |
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
-| Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
+| Funkcionalni zahtjevi |        |    3    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
 | Dijagram obrazaca |    7    |    3    |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |   2   |        |     3   |        |
@@ -147,18 +147,18 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram aktivnosti |        |        |        |        |   3     |        |        |
 | Dijagram komponenti |        |        |        |    6    |        |        |        |
 | Korištene tehnologije i alati |    2    |        |        |        |        |        |        |
-| Ispitivanje programskog rješenja |    3    |        |        |        |        |        |        |
+| Ispitivanje programskog rješenja |    3    |    2    |        |        |        |        |        |
 | Dijagram razmještaja |        |        |        |    3    |        |        |        |
 | Upute za puštanje u pogon |        |        |   8     |        |        |        |        |
 | Dnevnik sastajanja |    1    |        |   1     |        |        |        |        |
 | Zaključak i budući rad |        |        |   4     |        |        |        |        |
 | Popis literature |        |        |        |   1     |        |        |        |
-| Izrada dizajna |    36    |        |   15   |   26   |        |        |        |
+| Izrada dizajna |    36    |    1    |   15   |   26   |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |     15   |        10|
 | Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        10|
-| Frontend |   160     |        | 50       |   50     |        |        |        |
+| Frontend |   160     |    115    | 50       |   50     |        |        |        |
 | Backend |    10    |        |        |        |   140     | 150       |    65|
-| Spajanje frontenda i backenda |   40    |        |        |        |     30   |     30   |     30 |
+| Spajanje frontenda i backenda |   40    |    26    |        |        |     30   |     30   |     30 |
 
 
 
