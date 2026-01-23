@@ -145,18 +145,18 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram razreda |        |        |        |        |   3     |        |        |
 | Dijagram stanja |        |        |        |        |     3   |        |        |
 | Dijagram aktivnosti |        |        |        |        |   3     |        |        |
-| Dijagram komponenti |        |        |        |        |        |        |        |
+| Dijagram komponenti |        |        |        |    6    |        |        |        |
 | Korištene tehnologije i alati |    2    |        |        |        |        |        |        |
 | Ispitivanje programskog rješenja |    3    |        |        |        |        |        |        |
-| Dijagram razmještaja |        |        |        |        |        |        |        |
+| Dijagram razmještaja |        |        |        |    3    |        |        |        |
 | Upute za puštanje u pogon |        |        |   8     |        |        |        |        |
 | Dnevnik sastajanja |    1    |        |   1     |        |        |        |        |
 | Zaključak i budući rad |        |        |   4     |        |        |        |        |
-| Popis literature |        |        |        |        |        |        |        |
-| Izrada dizajna |    26    |        |   15   |   20   |        |        |        |
+| Popis literature |        |        |        |   1     |        |        |        |
+| Izrada dizajna |    26    |        |   15   |   26   |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |     15   |        |
 | Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        |
-| Frontend |   100     |        | 50       |        |        |        |        |
+| Frontend |   100     |        | 50       |   50     |        |        |        |
 | Backend |        |        |        |        |   140     | 150       |    60|
 | Spajanje frontenda i backenda |    28    |        |        |        |     30   |     30   |     30 |
 
