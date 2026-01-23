@@ -122,10 +122,11 @@ Ive Šarić
   
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+Gantogram prvi dio  
+<img width="1000" height="600" alt="gantogram1" src="https://github.com/user-attachments/assets/9ab6e032-70b2-4259-bc63-26ebea6f08cf" />  
+Gantogram drugi dio  
+<img width="1000" height="600" alt="gantogram2" src="https://github.com/user-attachments/assets/c30d7e0c-157c-49e1-b4da-b7ecc3594955" />
+
 
 # Tablica aktivnosti
 
@@ -139,34 +140,32 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Aktivnost (u satima) / Član | Ivana Veličković | Petar Blatančić-Vuković | Klara Bilać | Mia Grahovac | Ivan Miloš | Marin Denić | Ive Šarić |
 |----------------|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| Upravljanje projektom |    10    |        |        |        |        |        |        |
+| Upravljanje projektom |    40    |        |        |        |        |        |        |
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
-| Dijagram obrazaca |    5    |    3    |        |        |        |        |        |
+| Dijagram obrazaca |    7    |    3    |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |   2   |        |        |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
-| Arhitektura i dizajn sustava |        |        |        |        |        |        |        |
 | Baza podataka |        |        |        |        |        |        |       30 |
 | Dijagram razreda |        |        |        |        |        |        |        |
 | Dijagram stanja |        |        |        |        |        |        |        |
 | Dijagram aktivnosti |        |        |        |        |        |        |        |
 | Dijagram komponenti |        |        |        |        |        |        |        |
-| Korištene tehnologije i alati |        |        |        |        |        |        |        |
-| Ispitivanje programskog rješenja |        |        |        |        |        |        |        |
+| Korištene tehnologije i alati |    2    |        |        |        |        |        |        |
+| Ispitivanje programskog rješenja |    3    |        |        |        |        |        |        |
 | Dijagram razmještaja |        |        |        |        |        |        |        |
 | Upute za puštanje u pogon |        |        |        |        |        |        |        |
 | Dnevnik sastajanja |    1    |        |        |        |        |        |        |
 | Zaključak i budući rad |        |        |        |        |        |        |        |
 | Popis literature |        |        |        |        |        |        |        |
-| Dodatne stavke kako ste podijelili |        |        |        |        |        |        |        |
-| Izrada dizajna |        |        |   2    |   20   |        |        |        |
-| Izrada aplikacije |        |        |        |        |        |        |        |
-| Izrada početne stranice |        |        |        |        |        |        |        |
+| Izrada dizajna |    26    |        |   2    |   20   |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |        |        |
 | Spajanje s bazom podataka |        |        |        |        |        |        |        |
-| Izrada prezentacije |        |        |        |        |        |        |        |
-| Izrada prezentacije |        |        |        |        |        |        |        |
+| Frontend |   100     |        |        |        |        |        |        |
+| Backend |        |        |        |        |        |        |        |
+| Spajanje frontenda i backenda |    28    |        |        |        |        |        |        |
+
 
 
 
@@ -179,8 +178,13 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+### Opis izazova:
+Tijekom projekta suočili smo se s nekoliko značajnih izazova. Najveći problem bio je često kašnjenje u razvoju, što je usporavalo napredak i otežavalo planiranje daljnjih koraka. Također smo imali povremene poteškoće u komunikaciji između backenda i frontenda, što je rezultiralo greškama u API pozivima i neslaganjem podataka. Zbog toga smo ponekad morali dodatno provjeravati i prilagođavati logiku, a neki dijelovi su se morali ponovno implementirati.
+
+### Rješenja:
+Kako bismo prevladali te izazove, uveli smo redovitu provjeru statusa razvoja i bolju koordinaciju unutar tima. Razvili smo jasniji protokol za testiranje API-ja i uskladili strukturu podataka između frontenda i backenda. Također smo povećali broj kratkih koordinacijskih sastanaka kako bismo brže rješavali probleme i spriječili daljnje nesporazume.
+
+### Naučene lekcije:
+Iz ovog iskustva naučili smo da je pravovremena komunikacija ključna za uspješan rad, posebno kod projekata s više komponenti. Također smo shvatili koliko je važno planirati dovoljno vremena za integraciju frontenda i backenda, jer se upravo tu često pojavljuju nepredviđeni problemi. Ove lekcije će nam pomoći da u budućim projektima bolje organiziramo rad i izbjegnemo slične prepreke.
 
 
