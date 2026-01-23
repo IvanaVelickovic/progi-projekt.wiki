@@ -141,7 +141,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram obrazaca |    7    |    3    |        |        |        |        |        |
 | Sekvencijski dijagrami |        |        |        |   2   |        |     3   |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
-| Baza podataka |        |        |        |        |        |     20   |       30 |
+| Baza podataka |        |        |        |        |        |     20   |       35|
 | Dijagram razreda |        |        |        |        |   3     |        |        |
 | Dijagram stanja |        |        |        |        |     3   |        |        |
 | Dijagram aktivnosti |        |        |        |        |   3     |        |        |
@@ -157,8 +157,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada baze podataka |        |        |        |        |        |     15   |        |
 | Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        |
 | Frontend |   100     |        | 50       |        |        |        |        |
-| Backend |        |        |        |        |   140     | 150       |        |
-| Spajanje frontenda i backenda |    28    |        |        |        |     30   |     30   |        |
+| Backend |        |        |        |        |   140     | 150       |    60|
+| Spajanje frontenda i backenda |    28    |        |        |        |     30   |     30   |     30 |
 
 
 
