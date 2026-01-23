@@ -166,6 +166,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada baze podataka |        |        |        |        |        |        |        |
 | Spajanje s bazom podataka |        |        |        |        |        |        |        |
 | Izrada prezentacije |        |        |        |        |        |        |        |
+| Izrada prezentacije |        |        |        |        |        |        |        |
 
 
 
