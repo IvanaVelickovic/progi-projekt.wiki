@@ -139,12 +139,12 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
 | Dijagram obrazaca |    7    |    3    |        |        |        |        |        |
-| Sekvencijski dijagrami |        |        |        |   2   |        |        |        |
+| Sekvencijski dijagrami |        |        |        |   2   |        |     3   |        |
 | Opis ostalih zahtjeva |        |        |    2   |        |        |        |        |
-| Baza podataka |        |        |        |        |        |        |       30 |
-| Dijagram razreda |        |        |        |        |        |        |        |
-| Dijagram stanja |        |        |        |        |        |        |        |
-| Dijagram aktivnosti |        |        |        |        |        |        |        |
+| Baza podataka |        |        |        |        |        |     20   |       30 |
+| Dijagram razreda |        |        |        |        |   3     |        |        |
+| Dijagram stanja |        |        |        |        |     3   |        |        |
+| Dijagram aktivnosti |        |        |        |        |   3     |        |        |
 | Dijagram komponenti |        |        |        |        |        |        |        |
 | Korištene tehnologije i alati |    2    |        |        |        |        |        |        |
 | Ispitivanje programskog rješenja |    3    |        |        |        |        |        |        |
@@ -154,11 +154,11 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Zaključak i budući rad |        |        |   4     |        |        |        |        |
 | Popis literature |        |        |        |        |        |        |        |
 | Izrada dizajna |    26    |        |   15   |   20   |        |        |        |
-| Izrada baze podataka |        |        |        |        |        |        |        |
-| Spajanje s bazom podataka |        |        |        |        |        |        |        |
+| Izrada baze podataka |        |        |        |        |        |     15   |        |
+| Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        |
 | Frontend |   100     |        | 50       |        |        |        |        |
-| Backend |        |        |        |        |        |        |        |
-| Spajanje frontenda i backenda |    28    |        |        |        |        |        |        |
+| Backend |        |        |        |        |   140     | 150       |        |
+| Spajanje frontenda i backenda |    28    |        |        |        |     30   |     30   |        |
 
 
 
