@@ -134,7 +134,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Aktivnost (u satima) / Član | Ivana Veličković | Petar Blatančić-Vuković | Klara Bilać | Mia Grahovac | Ivan Miloš | Marin Denić | Ive Šarić |
 |----------------|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| Upravljanje projektom |    40    |        |        |        |        |        |        |
+| Upravljanje projektom |    50    |        |        |        |        |        |        |
 | Opis projektnog zadatka |   2     |        |        |        |        |        |        |
 | Funkcionalni zahtjevi |        |    2    |        |        |        |        |        |
 | Opis pojedinih obrazaca |        |        |    6   |        |        |        |        |
@@ -153,12 +153,12 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja |    1    |        |   1     |        |        |        |        |
 | Zaključak i budući rad |        |        |   4     |        |        |        |        |
 | Popis literature |        |        |        |   1     |        |        |        |
-| Izrada dizajna |    26    |        |   15   |   26   |        |        |        |
+| Izrada dizajna |    36    |        |   15   |   26   |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |     15   |        10|
 | Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        10|
-| Frontend |   100     |        | 50       |   50     |        |        |        |
-| Backend |        |        |        |        |   140     | 150       |    65|
-| Spajanje frontenda i backenda |    28    |        |        |        |     30   |     30   |     30 |
+| Frontend |   160     |        | 50       |   50     |        |        |        |
+| Backend |    10    |        |        |        |   140     | 150       |    65|
+| Spajanje frontenda i backenda |   40    |        |        |        |     30   |     30   |     30 |
 
 
 
