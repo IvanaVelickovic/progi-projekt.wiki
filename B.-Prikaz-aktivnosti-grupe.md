@@ -125,7 +125,10 @@ Ive Šarić
 Gantogram prvi dio  
 <img width="1000" height="600" alt="gantogram1" src="https://github.com/user-attachments/assets/9ab6e032-70b2-4259-bc63-26ebea6f08cf" />  
 Gantogram drugi dio  
-<img width="1000" height="600" alt="gantogram2" src="https://github.com/user-attachments/assets/c30d7e0c-157c-49e1-b4da-b7ecc3594955" />
+<img width="1000" height="600" alt="gantogram2" src="https://github.com/user-attachments/assets/c30d7e0c-157c-49e1-b4da-b7ecc3594955" />  
+  
+Link na notion page gdje su navedeni zadaci i gantogram:  
+https://www.notion.so/2968c9dce9d1800eab3ae9b06799ec35?v=2968c9dce9d18012a836000c7ead3786&source=copy_link
 
 
 # Tablica aktivnosti
