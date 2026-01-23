@@ -26,6 +26,7 @@
 |  2.4 | Napisane upute za puštanje aplikacije u pogon | Klara Bilać | 22.1.2026.|
 |  2.5 | Napisan zaključak | Klara Bilać | 22.1.2026.|
 |  2.6 | Dodan ispitni slučajevi za backend i ispitivanje sustava | Ive Šarić | 23.1.2026.|
+|  2.3 | Dodani gantogrami i grafovi s github insights u B. Prikaz aktivnosti grupe | Ivana Veličković | 23.1.2026.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
