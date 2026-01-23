@@ -154,10 +154,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Zaključak i budući rad |        |        |   4     |        |        |        |        |
 | Popis literature |        |        |        |   1     |        |        |        |
 | Izrada dizajna |    26    |        |   15   |   26   |        |        |        |
-| Izrada baze podataka |        |        |        |        |        |     15   |        |
+| Izrada baze podataka |        |        |        |        |        |     15   |        10|
 | Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        10|
-| Frontend |   100     |        | 50       |   50     |        |        |        10|
-| Backend |        |        |        |        |   140     | 150       |    60|
+| Frontend |   100     |        | 50       |   50     |        |        |        |
+| Backend |        |        |        |        |   140     | 150       |    65|
 | Spajanje frontenda i backenda |    28    |        |        |        |     30   |     30   |     30 |
 
 
