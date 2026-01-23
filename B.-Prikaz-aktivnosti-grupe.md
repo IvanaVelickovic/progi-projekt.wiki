@@ -1,14 +1,5 @@
-# ## TO DO 
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.  
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+#Dnevnik sastajanja  
 1. sastanak
 * Datum: 10. listopada 2025.
 * Prisustvovali: Ivana Veličković, 
@@ -173,11 +164,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 
 # Dijagram pregleda promjena 
+<img width="1200" height="512" alt="Commits over time" src="https://github.com/user-attachments/assets/35d1b1c8-aa1f-4e02-852f-20097cd8fad9" />  
+  
+<img width="1200" height="864" alt="Code frequency" src="https://github.com/user-attachments/assets/c88e1d57-51b3-419e-93d9-b6d04c5d9a7e" />
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
