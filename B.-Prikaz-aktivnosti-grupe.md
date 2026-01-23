@@ -73,6 +73,54 @@ Ive Šarić
   * dogovor oko funkcionalnosti vezanih za uređivanje profila učenika
   * analiza i komentiranje rješenja login-a i registracije
 
+6. sastanak
+* Datum: 11. prosinca 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * dogovor o daljnjoj implementaciji
+  * raspodjela Usecaseova po tjednima i po ulogama
+
+7. sastanak
+* Datum: 9. siječnja 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * dogovor za implementaciju alfa verzije aplikacije
+
+8. sastanak
+* Datum: 15. siječnja 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Mia Grahovac,
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * discord call, dogovor oko spajanja backenda i frontenda za implementirane funkcionalnosti
+
+9. sastanak
+* Datum: 22. siječnja 2025.
+* Prisustvovali: Ivana Veličković, 
+Petar Blatančić-Vuković, 
+Klara Bilać
+Ivan Miloš, 
+Marin Denić, 
+Ive Šarić
+* Teme sastanka:
+  * discord call, raspodjela preostale dokumentacije i ispitivanja funkcionalnosti
+  
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
