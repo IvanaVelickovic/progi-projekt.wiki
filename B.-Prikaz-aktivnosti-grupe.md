@@ -156,9 +156,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada dizajna |    36    |    1    |   15   |   26   |        |        |        |
 | Izrada baze podataka |        |        |        |        |        |     15   |        10|
 | Spajanje s bazom podataka |        |        |        |        |    10   |     15   |        10|
-| Frontend |   160     |    115    | 50       |   50     |   20     |    20    |    10    |
-| Backend |    10    |        |        |        |   140     | 150       |    65|
-| Spajanje frontenda i backenda |   40    |    26    |        |        |     30   |     30   |     30 |
+| Frontend |   200     |    140    | 50       |   50     |   20     |    20    |    10    |
+| Backend |    10    |    5    |        |        |   170     | 170       |    75|
+| Spajanje frontenda i backenda |   50    |    26    |        |        |     60   |     50   |     50 |
 
 
 
