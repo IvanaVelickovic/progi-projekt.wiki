@@ -23,6 +23,8 @@
 |  2.1 | Dodano još ispitnih slučajeva za frontend u poglavlje 6 | Ivana Veličković | 22.1.2026.|
 |  2.2 | Dodani opisi dijagrama komponenata i razmještaja | Mia Grahovac | 22.1.2026.|
 |  2.3 | Dodane slike za dijagram komponenata i dijagram razmještaja | Ivana Veličković | 23.1.2026.|
+|  2.4 | Napisane upute za puštanje aplikacije u pogon | Klara Bilać | 22.1.2026.|
+|  2.5 | Napisan zaključak | Klara Bilać | 22.1.2026.|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
